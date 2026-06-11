@@ -1,0 +1,121 @@
+/* Global */
+html, body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  background: #F8F9FF;
+  overflow-x: hidden; /* remove horizontal scroll */
+}
+
+/* Section */
+.team {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 52px;
+  letter-spacing: -0.4px;
+  color: #1E0E62;
+  text-shadow: 0px 4px 4px rgba(0,0,0,0.25);
+  margin-bottom: 15px;
+}
+
+/* Subtitle */
+.subtitle {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+  text-align: center;
+  color: rgba(21,20,57,0.4);
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+/* Button */
+.btn {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+  color: #1E0E62;
+  width: 180px;
+  height: 45px;
+  border: 2px solid #EBEAED;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 50px;
+  text-decoration: none;
+  background: transparent;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* smaller gap */
+  flex-wrap: nowrap; /* one line only */
+  overflow-x: hidden; /* remove horizontal scroll */
+}
+
+/* Card */
+.card {
+  width: 220px; /* small width to fit 3 in one line */
+  background: #FFFFFF;
+  border: 2px solid #EBEAED;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* Image */
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Text */
+.card h3 {
+  font-weight: 500;
+  font-size: 16px;
+  color: #1E0E62;
+  margin: 0 0 5px;
+}
+
+.card p {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 1px;
+  color: rgba(21,20,57,0.4);
+  margin: 0 0 10px;
+}
+
+/* Socials */
+.social-icons {
+  width: 100%;
+  display: flex;
+  border-top: 2px solid #EBEAED;
+}
+
+.social-icons i {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  color: rgba(21,20,57,0.4);
+  border-right: 2px solid #EBEAED;
+}
+
+.social-icons i:last-child {
+  border-right: none;
+}
